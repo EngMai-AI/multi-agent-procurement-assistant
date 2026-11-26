@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+litellm
+tavily-python
+scrapegraph-py<2
+google-genai
+gradio
+httpx
